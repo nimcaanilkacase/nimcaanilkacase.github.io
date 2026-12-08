@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Official portfolio and media website of Nimcaan Ilkacase — Surveying Engineering, GIS, water supply projects and media.">
+<meta name="theme-color" content="#101c2c">
+<title>Nimcaan Ilkacase | Portfolio & Media</title>
+<style>
+:root{--ink:#142238;--muted:#65748a;--paper:#f5f7fb;--white:#fff;--blue:#176b87;--gold:#d7a94b;--line:#e3e9f1;--navy:#101c2c}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.65}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:rgba(16,28,44,.96);backdrop-filter:blur(12px);color:#fff;border-bottom:1px solid #ffffff1a}
+.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:800;letter-spacing:.04em}.brand span{color:var(--gold)}
+nav{display:flex;align-items:center;gap:22px;font-size:.91rem;color:#d9e3ee}nav a:hover{color:var(--gold)}
+.actions{display:flex;gap:9px;align-items:center}.lang,.menu{border:1px solid #ffffff55;background:transparent;color:white;border-radius:99px;padding:8px 13px;cursor:pointer}.menu{display:none}
+.hero{background:radial-gradient(circle at 80% 15%,#23617b 0,#172f48 30%,#101c2c 72%);color:white;padding:92px 0 88px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.35fr .65fr;align-items:center;gap:55px}.eyebrow{color:#f0c96e;text-transform:uppercase;letter-spacing:.18em;font-size:.75rem;font-weight:800}
+h1{font-size:clamp(2.7rem,6vw,5.3rem);line-height:1.02;letter-spacing:-.055em;margin:18px 0}.hero p{max-width:650px;color:#d6e1eb;font-size:1.08rem}
+.hero-buttons{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:7px;font-weight:750;border:1px solid transparent}.primary{background:var(--gold);color:#182437}.secondary{border-color:#ffffff66;color:#fff}
+.monogram{width:min(300px,72vw);aspect-ratio:1;border:5px solid #ffffff55;border-radius:50%;margin:auto;overflow:hidden;box-shadow:0 0 0 18px #ffffff08,0 0 0 38px #ffffff05;background:#20364c}.monogram img{width:100%;height:100%;object-fit:cover;object-position:center 34%;display:block}
+section{padding:76px 0}.section-head{max-width:690px;margin-bottom:30px}.kicker{font-size:.75rem;color:var(--blue);font-weight:850;letter-spacing:.16em;text-transform:uppercase}.section-head h2{font-size:clamp(2rem,4vw,3rem);letter-spacing:-.04em;line-height:1.12;margin:8px 0 12px}.section-head p{color:var(--muted);margin:0}
+.about-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:35px;align-items:start}.about-copy{font-size:1.04rem;color:#44546a}.fact-panel{background:#fff;border:1px solid var(--line);border-radius:14px;padding:25px;box-shadow:0 10px 35px #1c34500a}.fact{padding:12px 0;border-bottom:1px solid var(--line)}.fact:last-child{border:0}.fact b{display:block;font-size:.77rem;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}.fact span{font-weight:700}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{background:#fff;border:1px solid var(--line);border-radius:13px;padding:23px;min-height:190px;transition:.2s}.card:hover{transform:translateY(-4px);box-shadow:0 14px 32px #1c345012}.card .symbol{width:42px;height:42px;border-radius:10px;background:#e8f2f6;color:var(--blue);display:grid;place-items:center;font-size:1.25rem;margin-bottom:17px}.card h3{margin:0 0 7px;font-size:1.12rem}.card p{margin:0;color:var(--muted);font-size:.94rem}
+.alt{background:#edf2f7}.media-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.media-card{background:white;border-radius:13px;overflow:hidden;border:1px solid var(--line)}.media-art{height:145px;background:linear-gradient(135deg,#16334c,#24738b);display:flex;align-items:end;padding:18px;color:#fff;font-weight:800;font-size:1.1rem}.media-card:nth-child(2) .media-art{background:linear-gradient(135deg,#34445c,#b18a45)}.media-card:nth-child(3) .media-art{background:linear-gradient(135deg,#203f3b,#5c8b70)}.media-body{padding:19px}.media-body small{color:var(--blue);font-weight:800;text-transform:uppercase;letter-spacing:.1em}.media-body p{color:var(--muted);font-size:.93rem;margin-bottom:0}
+.contact{background:var(--navy);color:#fff}.contact .section-head p{color:#c3cfdb}.contact-box{display:flex;align-items:center;justify-content:space-between;gap:25px;border:1px solid #ffffff30;border-radius:14px;padding:26px}.contact-box p{color:#c3cfdb;margin:4px 0 0}.contact-links{display:flex;gap:10px;flex-wrap:wrap}.contact-links a{border:1px solid #ffffff55;border-radius:7px;padding:10px 14px;font-weight:700}
+footer{background:#0b1421;color:#aab7c7;padding:22px 0;font-size:.85rem}.footer-row{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.note{font-size:.84rem;color:var(--muted);margin-top:20px}
+@media(max-width:800px){nav{display:none;position:absolute;top:72px;left:0;right:0;background:var(--navy);padding:18px 4%;flex-direction:column;align-items:flex-start}nav.open{display:flex}.menu{display:inline-block}.hero{padding:70px 0}.hero-grid,.about-grid{grid-template-columns:1fr}.monogram{width:190px;grid-row:1}.hero-copy{text-align:center}.hero-copy p{margin-inline:auto}.hero-buttons{justify-content:center}.cards,.media-grid{grid-template-columns:1fr 1fr}.contact-box{align-items:flex-start;flex-direction:column}}
+@media(max-width:520px){.cards,.media-grid{grid-template-columns:1fr}.nav{height:64px}nav{top:64px}.hero{padding:56px 0}.hero-grid{gap:32px}section{padding:58px 0}.contact-box{padding:20px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#home">NIMCAAN <span>ILKACASE</span></a>
+<nav id="nav">
+<a href="#about" data-en="About" data-so="Aniga">About</a><a href="#work" data-en="Expertise" data-so="Xirfadaha">Expertise</a><a href="#media" data-en="Media" data-so="Warbaahin">Media</a><a href="#contact" data-en="Contact" data-so="Xiriir">Contact</a>
+</nav>
+<div class="actions"><button class="lang" id="langBtn" type="button">SO</button><button class="menu" id="menuBtn" type="button" aria-label="Open menu">☰</button></div>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid">
+<div class="hero-copy"><div class="eyebrow" data-en="Personal portfolio · Media" data-so="Bog shaqsiyeed · Warbaahin">Personal portfolio · Media</div>
+<h1>Nimcaan<br>Ilkacase<span style="color:var(--gold)">.</span></h1>
+<p data-en="Surveying Engineering graduate, GIS enthusiast and media contributor. I connect field experience, technology and storytelling to make information useful and accessible." data-so="Qalin-jabiye Surveying Engineering ah, xiiseeya GIS, kana shaqeeya warbaahinta. Waxaan isku xidhaa waayo-aragnimada goobta, tiknoolajiyadda iyo tebinta sheekooyinka si xogtu u noqoto mid waxtar leh oo la heli karo.">Surveying Engineering graduate, GIS enthusiast and media contributor. I connect field experience, technology and storytelling to make information useful and accessible.</p>
+<div class="hero-buttons"><a class="btn primary" href="#work" data-en="Explore my work" data-so="Eeg shaqadayda">Explore my work</a><a class="btn secondary" href="#contact" data-en="Get in touch" data-so=" ila soo xiriir">Get in touch</a></div>
+</div><div class="monogram"><img src="profile.jpg" alt="Portrait of Nimcaan Ilkacase"></div>
+</div></section>
+<section id="about"><div class="wrap">
+<div class="section-head"><div class="kicker" data-en="A little about me" data-so="Wax yar oo aniga igu saabsan">A little about me</div><h2 data-en="Engineering, curiosity and communication." data-so="Injineernimo, hal-abuur iyo isgaadhsiin.">Engineering, curiosity and communication.</h2></div>
+<div class="about-grid"><div class="about-copy">
+<p data-en="I am Nimcaan Ilkacase, a Surveying Engineering graduate of Jigjiga University. My interests include land surveying, geospatial information systems, mapping and water-supply infrastructure." data-so="Waxaan ahay Nimcaan Ilkacase, kana qalin-jabiyey Jaamacadda Jigjiga qaybta Surveying Engineering. Waxaan xiiseeyaa cabbirka dhulka, nidaamyada xogta juqraafiyeed (GIS), samaynta khariidadaha iyo kaabayaasha biyaha.">I am Nimcaan Ilkacase, a Surveying Engineering graduate of Jigjiga University. My interests include land surveying, geospatial information systems, mapping and water-supply infrastructure.</p>
+<p data-en="Alongside engineering, I contribute to media work and enjoy presenting stories and information in a clear, responsible way. This website is a home for my professional journey, selected work and media updates." data-so="Marka laga yimaaddo injineernimada, waxaan ka qayb qaataa hawlaha warbaahinta, waxaanan jecelahay in xogta iyo sheekooyinka loo gudbiyo si cad oo masuuliyad leh. Website-kan waa hoyga safarkayga shaqo, mashaariicdayda iyo wararkayga warbaahineed.">Alongside engineering, I contribute to media work and enjoy presenting stories and information in a clear, responsible way. This website is a home for my professional journey, selected work and media updates.</p>
+</div><div class="fact-panel">
+<div class="fact"><b data-en="Education" data-so="Waxbarasho">Education</b><span>Jigjiga University · Surveying Engineering</span></div>
+<div class="fact"><b data-en="Professional interests" data-so="Xirfadaha aan xiiseeyo">Professional interests</b><span>Surveying · GIS · Mapping · Water Supply</span></div>
+<div class="fact"><b data-en="Media" data-so="Warbaahin">Media</b><span>Dhab TV · Freelance media contribution</span></div>
+<div class="fact"><b data-en="Based in" data-so="Goobta">Based in</b><span>Somali Region, Ethiopia</span></div>
+</div></div></div></section>
+<section class="alt" id="work"><div class="wrap">
+<div class="section-head"><div class="kicker" data-en="What I do" data-so="Waxaan qabto">What I do</div><h2 data-en="Areas of focus" data-so="Meelaha aan ku shaqeeyo">Areas of focus</h2><p data-en="A blend of technical skills and communication experience." data-so="Isku-dar xirfado farsamo iyo waayo-aragnimo isgaadhsiineed.">A blend of technical skills and communication experience.</p></div>
+<div class="cards">
+<article class="card"><div class="symbol">⌖</div><h3>Land Surveying</h3><p data-en="Field data collection, positioning, setting out and survey documentation." data-so="Xog-ururinta goobta, cabbirka, calaamadeynta iyo diyaarinta warbixinnada surveying-ka.">Field data collection, positioning, setting out and survey documentation.</p></article>
+<article class="card"><div class="symbol">▦</div><h3>GIS & Mapping</h3><p data-en="Spatial data management, mapping, coordinate systems and geospatial analysis." data-so="Maareynta xogta juqraafiyeed, khariidaynta, coordinate systems iyo falanqaynta GIS.">Spatial data management, mapping, coordinate systems and geospatial analysis.</p></article>
+<article class="card"><div class="symbol">⌁</div><h3>AutoCAD & Civil 3D</h3><p data-en="Survey drawings, design support, surface data and engineering documentation." data-so="Sawirrada farsamo, taageerada naqshadeynta, surface data iyo dukumentiyada injineernimada.">Survey drawings, design support, surface data and engineering documentation.</p></article>
+<article class="card"><div class="symbol">◉</div><h3>Water Supply</h3><p data-en="Survey support and field coordination for water-supply infrastructure projects." data-so="Taageerada surveying-ka iyo isku-dubbaridka hawlaha goobta ee mashaariicda biyaha.">Survey support and field coordination for water-supply infrastructure projects.</p></article>
+<article class="card"><div class="symbol">▤</div><h3>Media & Reporting</h3><p data-en="Research, storytelling and clear presentation of public-interest information." data-so="Cilmi-baadhis, tebinta sheekooyinka iyo soo bandhigidda xogta danta guud.">Research, storytelling and clear presentation of public-interest information.</p></article>
+<article class="card"><div class="symbol">✦</div><h3>Learning & Growth</h3><p data-en="Continuously developing technical knowledge, professional practice and communication." data-so="Joogteynta barashada aqoonta farsamo, hab-dhaqanka shaqo iyo isgaadhsiinta.">Continuously developing technical knowledge, professional practice and communication.</p></article>
+</div></div></section>
+<section id="media"><div class="wrap">
+<div class="section-head"><div class="kicker" data-en="Media desk" data-so="Qaybta warbaahinta">Media desk</div><h2 data-en="Stories, field notes and updates." data-so="Sheekooyin, qoraallo goobta ah iyo warar.">Stories, field notes and updates.</h2><p data-en="A space for future articles, reports, videos and selected media work." data-so="Meel lagu soo bandhigi doono maqaallo, warbixinno, muuqaallo iyo shaqooyin warbaahineed.">A space for future articles, reports, videos and selected media work.</p></div>
+<div class="media-grid">
+<article class="media-card"><div class="media-art">FIELD NOTES</div><div class="media-body"><small data-en="Engineering" data-so="Injineernimo">Engineering</small><h3 data-en="From the field" data-so="Warbixin goobta laga keenay">From the field</h3><p data-en="Project observations, surveying experiences and practical lessons from infrastructure work." data-so="Kormeerro mashruuc, waayo-aragnimada surveying-ka iyo casharro laga bartay shaqada kaabayaasha.">Project observations, surveying experiences and practical lessons from infrastructure work.</p></div></article>
+<article class="media-card"><div class="media-art">GIS & MAPS</div><div class="media-body"><small data-en="Technology" data-so="Tiknoolajiyad">Technology</small><h3 data-en="Maps that explain" data-so="Khariidado xogta sharxaya">Maps that explain</h3><p data-en="Geospatial insights, mapping projects and accessible explanations of location-based data." data-so="Fahamka xogta juqraafiyeed, mashaariicda khariidaynta iyo sharaxaad fudud oo xogta goobta ah.">Geospatial insights, mapping projects and accessible explanations of location-based data.</p></div></article>
+<article class="media-card"><div class="media-art">NEWS & PEOPLE</div><div class="media-body"><small data-en="Media" data-so="Warbaahin">Media</small><h3 data-en="Stories that matter" data-so="Sheekooyin muhiim ah">Stories that matter</h3><p data-en="A place for interviews, community stories and public-interest reporting." data-so="Meel loogu talagalay waraysiyo, sheekooyinka bulshada iyo wararka danta guud.">A place for interviews, community stories and public-interest reporting.</p></div></article>
+</div><p class="note" data-en="These are section previews. Add your published articles, videos and project photos here when ready." data-so="Kuwani waa hordhacyo qaybaha website-ka. Halkan ku dar maqaallada, muuqaalada iyo sawirrada mashaariicda marka ay kuu diyaar noqdaan.">These are section previews. Add your published articles, videos and project photos here when ready.</p>
+</div></section>
+<section class="contact" id="contact"><div class="wrap">
+<div class="section-head"><div class="kicker" style="color:#e8c36d" data-en="Contact" data-so="Xiriir">Contact</div><h2 data-en="Let's connect." data-so="Aan wada xiriirno.">Let's connect.</h2><p data-en="For professional opportunities, project discussions, media collaboration or enquiries, reach out through your preferred channel." data-so="Fursado shaqo, wada-shaqayn mashruuc, iskaashi warbaahineed ama su'aalo kale, igala soo xiriir habka kuu fudud.">For professional opportunities, project discussions, media collaboration or enquiries, reach out through your preferred channel.</p></div>
+<div class="contact-box"><div><strong data-en="Nimcaan Ilkacase" data-so="Nimcaan Ilkacase">Nimcaan Ilkacase</strong><p data-en="Surveying Engineering · GIS · Media" data-so="Surveying Engineering · GIS · Warbaahin">Surveying Engineering · GIS · Media</p></div>
+<div class="contact-links"><a href="https://www.facebook.com/share/1NCshWHPB7/?mibextid=wwXIfr" target="_blank" rel="noopener">Facebook</a><a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a><a href="mailto:Nimcaanilkacase45@gmail.com">Email</a></div></div>
+<p class="note" style="color:#aebdcd" data-en="Before publishing, replace the Facebook and LinkedIn links with your own official accounts." data-so="Ka hor intaadan website-ka faafin, ku beddel linkiyada Facebook iyo LinkedIn kuwaaga rasmiga ah.">Before publishing, replace the Facebook and LinkedIn links with your own official accounts.</p>
+</div></section>
+</main>
+<footer><div class="wrap footer-row"><span>© <span id="year"></span> Nimcaan Ilkacase. <span data-en="All rights reserved." data-so="Xuquuqdu way dhowran tahay.">All rights reserved.</span></span><span data-en="Personal Portfolio & Media" data-so="Portfolio Shaqsiyeed & Warbaahin">Personal Portfolio & Media</span></div></footer>
+<script>
+const langBtn=document.getElementById('langBtn');let lang='en';
+function setLang(next){lang=next;document.documentElement.lang=lang;document.querySelectorAll('[data-en]').forEach(el=>{el.textContent=el.dataset[lang]});langBtn.textContent=lang==='en'?'SO':'EN'}
+langBtn.addEventListener('click',()=>setLang(lang==='en'?'so':'en'));
+document.getElementById('menuBtn').addEventListener('click',()=>document.getElementById('nav').classList.toggle('open'));
+document.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>document.getElementById('nav').classList.remove('open')));
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body></html>
